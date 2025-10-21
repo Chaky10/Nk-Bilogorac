@@ -1,0 +1,481 @@
+/* ====== GLOBAL ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #0b1a0e;
+  color: white;
+  line-height: 1.6;
+}
+
+/* ====== HEADER ====== */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #103a19;
+  color: white;
+  padding: 10px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+header img.logo {
+  height: 80px;
+  border-radius: 50%;
+}
+
+header.scrolled {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+.titles h3 {
+  font-size: 18px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.titles h2 {
+  font-size: 36px;
+  margin-top: -5px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  background-color: #1ed760;
+  border-radius: 5px;
+}
+
+/* ====== DROPDOWN ====== */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color:#1b4720;
+  min-width: 150px;
+  z-index: 9999;
+  top: 100%;
+  left: 0;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* ====== HAMBURGER MENU ====== */
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+  font-size: 28px;
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .navbar.active {
+    display: flex;
+  }
+
+  .navbar a {
+    padding: 15px;
+    border-top: 1px solid #1b4720;
+  }
+
+  .dropdown-content {
+    position: static;
+    background-color: #1b4720;
+  }
+}
+
+/* ====== MAIN ====== */
+body#index main {
+  background: url("slike/naslovna2.jpg") no-repeat center center/cover;
+  width: 100%;
+  margin: 0; 
+  padding: 40px 0 0 0; 
+  min-height: 60vh;
+}
+
+/* ====== INFO SEKCIJA ====== */
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 90%;
+  margin: 0 auto; 
+  padding: 30px 0 ;
+  gap: 2%;
+  flex-wrap: wrap;
+}
+
+.mapa {
+  flex: 1 3;
+}
+
+.mapa iframe {
+  width: 100%;
+  height: 250px;
+  border: none;
+  border-radius: 10px;
+}
+
+.sponzori {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  background-color: lightgray;
+}
+
+.sponzori img {
+  width: 45%;
+  opacity: 0.85;
+  transition: 0.3s;
+  border-radius: 10px;
+}
+
+.sponzori img:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* ====== RESPONSIVE INFO SEKCIJA ====== */
+@media (max-width: 768px) {
+  .info {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mapa, .sponzori {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .mapa iframe {
+    width: 100% !important;
+    height: 220px;
+  }
+
+  .sponzori img {
+    width: 40%;
+  }
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background-color: #103a19;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 2px; 
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer i {
+  font-size: 24px;
+  margin: 10px;
+  color: white;
+  transition: 0.3s;
+}
+
+footer i:hover {
+  color: #ccc;
+}
+
+/*====== REZULTAT =====*/
+#rezultat {
+  color: aqua;
+}
+
+/*======= KLUB =======*/
+#stadion {
+  background: url(slike/stadion.webp) no-repeat center center/cover;
+  width: 100%;
+  margin: 0; 
+  padding: 40px 0 0 0; 
+  min-height: 100vh;
+}
+
+#stadion h2 {
+  border-bottom: 2px solid goldenrod;
+  padding-top: 30px;
+  display: inline-block;
+}
+
+#stadion a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#grb {
+  opacity: 0.1;
+}
+
+/* ====== SENIORI I KADETI ====== */
+body#ekipa {
+  background: url("slike/pozadina-ekipa.jpg") no-repeat center center/cover;
+  min-height: 100vh;
+  padding-top: 120px;
+  margin: 0;
+}
+
+body#ekipa header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.75);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+#ekipa h1 {
+  text-align: center;
+  color: #fff;
+  font-size: 2.4em;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 5px #000;
+}
+
+/* Pozicija */
+.pozicija h2 {
+  text-align: center;
+  color: #fff;
+  border-bottom: 2px solid rgba(255,255,255,0.4);
+  display: inline-block;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 4px black;
+}
+
+/* Flex igrači */
+.igraci {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 60px;
+}
+
+/* Kartica igrača */
+.igrac {
+  position: relative;
+  flex: 0 1 220px;
+  overflow: hidden;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.igrac img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.igrac:hover img {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Ime i broj */
+.igrac p, .igrac .broj {
+  position: absolute;
+  bottom: 10px;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.9em;
+  text-shadow: 1px 1px 3px black;
+}
+
+.igrac p {
+  right: 10px;
+}
+
+.igrac .broj {
+  left: 10px;
+  font-weight: bold;
+}
+
+/* ====== RESPONSIVE IGRAČI ====== */
+@media (max-width: 1024px) {
+  .igrac {
+    flex: 0 1 180px;
+  }
+  .igrac img {
+    height: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .igrac {
+    flex: 0 1 42%;
+  }
+  .igrac img {
+    height: 180px;
+    filter: brightness(1.05);
+  }
+  .igrac:hover img {
+    transform: scale(1.03);
+  }
+}
+
+@media (max-width: 480px) {
+  .igrac {
+    flex: 0 1 85%;
+  }
+  .igrac img {
+    height: 160px;
+    filter: brightness(1.1);
+  }
+}
+
+/* ===== ŠKOLA NOGOMETA ===== */
+.škola-slike {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px auto;
+  max-width: 1200px;
+  padding: 0 10px;
+}
+
+.škola-slike img {
+  width: calc(25% - 15px);
+  border-radius: 10px;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.škola-slike img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 1024px) {
+  .škola-slike img {
+    width: calc(33.333% - 15px);
+  }
+}
+
+@media (max-width: 768px) {
+  .škola-slike img {
+    width: calc(50% - 15px);
+  }
+}
+
+@media (max-width: 480px) {
+  .škola-slike img {
+    width: 100%;
+  }
+}
+
+/* ====== ISPRAVKA ZA INDEX STRANICU ====== */
+
+/* Vraća pozadinu naslovne slike */
+body#index main {
+  background: url("slike/naslovna2.jpg") no-repeat center center/cover;
+  width: 100%;
+  margin: 0;
+  padding: 40px 0 0 0;
+  min-height: 60vh;
+}
+
+/* Navbar na početnoj da bude neprozirni zeleni kao prije */
+body#index header {
+  background-color: #103a19;
+  position: sticky;
+  top: 0;
+  box-shadow: none;
+}
+
+/* Naslovni tekst na početnoj — vraćamo kontrast */
+body#index h1,
+body#index h2,
+body#index h3,
+body#index p {
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Uklanjamo tamni overlay s početne (ako se pojavio) */
+body#index::before {
+  content: none;
+}
+
+/* Uklanjamo stilove headera s ekipa stranice */
+body#index header.scrolled {
+  box-shadow: none;
+}
+
+/* Održavamo font i boje linkova na početnoj */
+body#index .navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+body#index .navbar a:hover {
+  background-color: #1ed760;
+  border-radius: 5px;
+}

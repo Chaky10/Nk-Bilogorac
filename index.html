@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NK Bilogorac</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="slike/grb.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body id="index">
+
+  <header>
+    <img src="slike/grb.jpg" alt="Grb kluba" class="logo">
+
+    <div class="titles">
+      <h3>Nogometni klub</h3>
+      <h2>Bilogorac</h2>
+    </div>
+
+    <!-- Hamburger gumb -->
+    <div class="menu-toggle" id="menu-toggle">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <nav class="navbar" id="navbar">
+      <div class="dropdown">
+        <a href="#">Momčad <span class="arrow">▼</span></a>
+        <div class="dropdown-content">
+          <a href="seniori.html">Seniori</a>
+          <a href="kadeti.html">Kadeti</a>
+          <a href="u-15.html">U-15</a>
+          <a href="u-13.html">U-13</a>
+          <a href="u-11.html">U-11</a>
+        </div>
+      </div>
+      <a href="klub.html">Klub</a>
+      <a href="škola.html">Škola</a>
+      <a href="povijest.html">Povijest</a>
+      <a href="galerija.html">Galerija</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="kolo">
+      <div>
+        <h3>Prethodno kolo:</h3>
+        <img src="slike/trnski2.jpg" alt="Rezultat" onclick="location.href='rezultat.html'">
+      </div>
+      <div>
+        <h3>Sljedeće kolo:</h3>
+        <img src="slike/najava.jpg" alt="Najava" onclick="location.href='najava.html'">
+      </div>
+      <div>
+        <h3>Tablica:</h3>
+        <img src="slike/tablica8.jpg" alt="tablica" onclick="location.href='https://semafor.hns.family/klubovi/1374/nk-bilogorac-vt'">
+      </div>
+    </section>
+  </main>
+
+  <section class="info">
+      <div class="mapa">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2775.02063877641!2d16.9256564!3d45.9308873!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4766348c77a81367%3A0x8c3ed1f9959c776!2sNOGOMETNI%20KLUB%20BILOGORAC!5e0!3m2!1shr!2shr!4v1743167298068!5m2!1shr!2shr"
+          allowfullscreen="" loading="lazy"></iframe>
+      </div>
+
+      <aside class="sponzori">
+        <img src="slike/erste.png" alt="Sponzor 1">
+        <img src="slike/koestlin.jpg" alt="Sponzor 2">
+        <img src="slike/pan.gif" alt="Sponzor 3">
+        <img src="slike/demaring.png" alt="Sponzor 4">
+        <img src="slike/logo sa majicom.jpg" alt="sponzor 5">
+      </aside>
+  </section>
+
+  <footer>
+    <div class="footer-bottom">
+      <h4>NK Bilogorac</h4>
+      <p>Ulica Braće Radić 25, 43226 Veliko Trojstvo</p>
+      <p><a href="mailto:bilogorac@gmail.com">bilogorac@gmail.com</a></p>
+      <a href="https://www.facebook.com/bilogorac.nk" target="_blank"><i class="fab fa-facebook"></i></a>
+      <p>&copy; Chaky</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
